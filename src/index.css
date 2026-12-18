@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-bg-app: #F7F8FA;
+  --color-surface: #FFFFFF;
+  --color-navy-900: #1D2D4C;
+  --color-navy-800: #263B63;
+  --color-navy-700: #314A7A;
+  --color-accent: #4778C7;
+  --color-accent-hover: #3B67B0;
+  --color-text-primary: #202939;
+  --color-text-secondary: #64748B;
+  --color-border-subtle: #E7EAF0;
+}
+
+:root {
+  font-family: "Inter", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #202939;
+  background-color: #F7F8FA;
+  font-size: 16px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html.a11y-font-small {
+  font-size: 14px;
+}
+html.a11y-font-standard {
+  font-size: 16px;
+}
+html.a11y-font-large {
+  font-size: 18px;
+}
+html.a11y-font-xlarge {
+  font-size: 20px;
+}
+
+/* High contrast mode */
+html.a11y-high-contrast body {
+  background-color: #ffffff;
+  color: #000000;
+}
+html.a11y-high-contrast .border-\[\#E7EAF0\] {
+  border-color: #1e293b !important;
+}
+html.a11y-high-contrast .text-slate-500,
+html.a11y-high-contrast .text-slate-400,
+html.a11y-high-contrast .text-slate-600 {
+  color: #0f172a !important;
+}
+html.a11y-high-contrast .bg-\[\#F7F8FA\] {
+  background-color: #f1f5f9 !important;
+}
+
+/* Reduced motion */
+html.a11y-reduced-motion *,
+html.a11y-reduced-motion *::before,
+html.a11y-reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #F7F8FA;
+  color: #202939;
+  overflow-x: hidden;
+}
+
+:focus-visible {
+  outline: 2px solid #4778C7;
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 100;
+  background: #263B63;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.skip-link:focus {
+  left: 12px;
+}
+
+/* Subtle enterprise scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
